@@ -1,0 +1,23 @@
+{
+  "artifactSha256": "sha256:c9aa42459262fd51a5c9d7dcb97c47224143d1cd85ec2847af918789e9e44bb0",
+  "entryCount": 13,
+  "extraArtifacts": [
+    {
+      "artifactSha256": "sha256:6fd3f34aab7ea9f4acde4daebb03777ca590cafc5a5072dcc1951ac2458cda0d",
+      "format": "toon@1",
+      "path": "docs/interfaces/generated/koru-interfaces.toon"
+    }
+  ],
+  "generator": {
+    "name": "wellmanifest-registry",
+    "version": "0.1.0"
+  },
+  "projectionId": "KORU_INTERFACES_V1",
+  "schema": "wellmanifest.registry/sidecar/v1",
+  "semanticSha256": "sha256:6356e494cd72c3c77263d7c1a7b4072042af7c0cfef8f469fb03b43a476da990",
+  "source": "docs/interfaces/koru-interface-registry.registry.policy",
+  "specSha256": "sha256:076bead205a1844b4a543fe5a018c09f9520724f32114748ebd46eb3af4a9f94",
+  "target": "docs/interfaces/generated/koru-interfaces.projection.json",
+  "targetFormat": "repo-json@1",
+  "targetSchema": "wellmanifest.scope/service-catalog/v1"
+}
